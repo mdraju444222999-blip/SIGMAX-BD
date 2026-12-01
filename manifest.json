@@ -3,6 +3,7 @@
   "short_name": "RG 2.0",
   "description": "RG 2.0 Mobile Game",
   "start_url": "./",
+  "scope": "./",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#080808",
